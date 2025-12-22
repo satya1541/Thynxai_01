@@ -1,0 +1,81 @@
+{
+  "colorScheme": "dark",
+  "fonts": [
+    {
+      "family": "Work Sans",
+      "count": 43
+    },
+    {
+      "family": "sans-serif",
+      "count": 43
+    }
+  ],
+  "colors": {
+    "primary": "#FFFFFF",
+    "accent": "#FFFFFF",
+    "background": "#000000",
+    "textPrimary": "#000000",
+    "link": "#FFFFFF"
+  },
+  "typography": {
+    "fontFamilies": {
+      "primary": "Work Sans",
+      "heading": "Work Sans"
+    },
+    "fontStacks": {
+      "body": [
+        "Work Sans",
+        "sans-serif"
+      ],
+      "heading": [
+        "Work Sans",
+        "sans-serif"
+      ],
+      "paragraph": [
+        "Work Sans",
+        "sans-serif"
+      ]
+    },
+    "fontSizes": {
+      "h1": "19.2px",
+      "h2": "19.2px",
+      "body": "19.2px"
+    }
+  },
+  "spacing": {
+    "baseUnit": 8,
+    "borderRadius": "0px"
+  },
+  "components": {},
+  "images": {
+    "logo": "File saved at: attached_assets/logo.png",
+    "favicon": "File saved at: attached_assets/favicon.png",
+    "ogImage": "File saved at: attached_assets/ogImage.png"
+  },
+  "__framework_hints": [
+    "Webflow"
+  ],
+  "__llm_logo_reasoning": {
+    "selectedIndex": 1,
+    "reasoning": "Heuristic fallback: Good indicators: visible, top-left position, highest logo on page, alt matches logo/brand, src contains logo, class contains logo, reasonable size, body location without header (penalty). Score: 50 (ahead by 39 points)",
+    "confidence": 0.65
+  },
+  "__llm_button_reasoning": {
+    "primary": {
+      "index": -1,
+      "text": "N/A",
+      "reasoning": "LLM failed"
+    },
+    "secondary": {
+      "index": -1,
+      "text": "N/A",
+      "reasoning": "LLM failed"
+    },
+    "confidence": 0
+  },
+  "confidence": {
+    "buttons": 0,
+    "colors": 0,
+    "overall": 0
+  }
+}
